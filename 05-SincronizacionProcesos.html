@@ -67,7 +67,7 @@
             <li>Problema del Productor - Consumidor</li>
             <li>Monitores</li>
             <li>Bloqueos mutuos</li>
-						<li>Problemas de clásicos de sincronización</li>
+						<li>Problemas clásicos de sincronización</li>
 					</ul>
 				</section>
 				<section id="introduccion">
@@ -94,7 +94,7 @@
 					<ul>
 						<li>¿Cómo un proceso puede comunicarse con otro?</li>
 						<li>
-							¿Cómo hacer que dos o mas procesos no
+							¿Cómo hacer que dos o más procesos no
 							interfieran entre si?
 						</li>
 						<li>
@@ -232,7 +232,7 @@
 		            <h2>Exclusión Mutua con Espera ocupada</h2>
 		            <h3>Variables de Cerradura</h3>
 		            <p>
-		                En sistemas con múltiples procesadores o distribuidos, se presente
+		                En sistemas con múltiples procesadores o distribuidos, se presenta
 		                un problema: <strong> si dos procesos verifican al mismo tiempo </strong>
 		                el valor de la cerradura y está en 0, ambos ingresan a la región
 		                crítica.
@@ -476,7 +476,7 @@ void salirSC(int proceso) {
 		            <ul>
 		                <li>Propuesto por Dijkstra en 1965.</li>
 		                <li>
-		                    Es una varible entera denominada
+		                    Es una variable entera denominada
 		                    <em>S</em> donde (exceptuando su inicialización)
 		                    se acceden mediante llamadas <strong>wait()</strong>
 		                    y <strong>signal()</strong>.
@@ -517,13 +517,13 @@ void salirSC(int proceso) {
 		            </ul>
 	            </section>
 				<section id="productor-consumidor-semaforos">
-		            <h3>Productor - Consumidor<br> con Semaforos</h3>
+		            <h3>Productor - Consumidor<br> con Semáforos</h3>
 		            <ol>
 		                <li><strong>FULL (LLeno):</strong>cuenta las ranuras ocupadas.</li>
 		                <li><strong>EMPTY (Vacío):</strong>cuenta las ranuras libres.</li>
 		                <li>
-		                    <strong>MUTEX:</strong>Controla que tanto el consumidor,
-		                    como productor entre al mismo tiempo al buffer.
+		                    <strong>MUTEX:</strong>Evita que el consumidor y
+		                    el productor entre al mismo tiempo al buffer.
 		                </li>
 		            </ol>
 		        </section>
@@ -721,7 +721,7 @@ int IN, OUT;</code>
 		            </div>
 		        </section>
 		        <section id="lector-escritor">
-		            <h3>Problemas de clásicos de sincronización</h3>
+		            <h3>Problemas clásicos de sincronización</h3>
 		            <div class="half left">
 		                <ul>
 		                    <li>
@@ -742,7 +742,7 @@ int IN, OUT;</code>
 		            </div>
 		        </section>
 		        <section id="lector-escritor-2">
-		            <h2>Problemas de clásicos de sincronización</h2>
+		            <h2>Problemas clásicos de sincronización</h2>
 	                <h3>Lectores - escritores</h3>
 	                <p>La solución al problema utiliza:</p>
 	                <ul>
@@ -804,7 +804,7 @@ int IN, OUT;</code>
 	            	</ul>
 	            </section>
 	            <section id="problemas-filosofos-2">
-		            <h3>Problemas de clásicos de sincronización</h3>
+		            <h3>Problemas clásicos de sincronización</h3>
 		            <h4>Problema de los Filósofos</h4>
 		            <div>
 		                <p>
@@ -814,7 +814,7 @@ int IN, OUT;</code>
 		                	<code class="cpp">#define N 4
 while (true) {
     wait(chopstick[i]);
-    wait(chopstick[(i + 1) % (N - 1))]);
+    wait(chopstick[(i + 1) % (N - 1)]);
     comer();
 
     signal(chopstick[i]);

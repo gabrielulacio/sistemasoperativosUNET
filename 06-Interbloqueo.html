@@ -85,7 +85,7 @@
 
 					<ul>
 						<li>
-							<strong>Interbloqueo</strong>: ocurre cuando dos o mas procesos
+							<strong>Interbloqueo</strong>: ocurre cuando dos o más procesos
 							permanentemente se bloquean mutuamente (no pueden cambiar de
 							estado), donde cada proceso tiene bloqueado un recurso que otros
 							procesos intentan bloquear. No existe una solución general para
@@ -273,7 +273,7 @@
 				<section id="estrategias-evitar-interbloqueo">
 					<h2>Estrategias para evitar<br>el interbloqueo</h2>
 					<p>
-						Existe maneras de evitar el interbloqueo si se conoce cierta
+						Existen maneras de evitar el interbloqueo si se conoce cierta
 						información de los procesos antes de asignarle recursos.
 					</p>
 					<p>
@@ -454,7 +454,7 @@
 							se considera como <strong>estado seguro</strong>, si los recursos
 							que pide Pi, en el peor de los casos se pueden atender
 							con los recursos disponibles más los recursos poseídos por todos
-							los procesos <strong>Pj, j %lt; i</strong> (procesos anteriores).
+							los procesos <strong>Pj, j &lt; i</strong> (procesos anteriores).
 						</li>
 						<li>
 							El peor caso: que todos los procesos soliciten a la vez el
@@ -670,7 +670,7 @@
 							<h3>Necesidades máximas</h3>
 						</div>
 					</div>
-					<p class="note">P2 necesita 1 instacia del recurso A y 2 instancias del recurso C</p>
+					<p class="note">P2 necesita 1 instancia del recurso A y 2 instancias del recurso C</p>
 				</section>
 				<section id="algoritmo-avestruz">
 					<h2>Estrategias para<br>enfrentar los bloqueos</h2>
@@ -765,7 +765,7 @@
 
 				<section id="recuperacion-interbloqueo">
 					<h2>Detección y recuperación<br> de los interbloqueos</h2>
-					<h3>Recuperación de los interbloqueo</h3>
+					<h3>Recuperación de los interbloqueos</h3>
 					<p>
 						Para recuperarse, el sistema debe llamar a un algoritmo de
 						detección y realizar una de las siguientes opciones para romper
@@ -824,7 +824,7 @@
 						<li>
 							<strong>Selección de una víctima: </strong>
 							se escoge un proceso para expropiar un recurso basándose
-							en decisiones que garantizen que se evita el interbloqueo.
+							en decisiones que garanticen que se evita el interbloqueo.
 						</li>
 						<li>
 							<strong>Anulación: </strong> debido a que no se puede
